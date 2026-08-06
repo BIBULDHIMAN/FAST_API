@@ -37,4 +37,4 @@ app.include_router(user_router)
 
 @app.get("/")
 async def root():
-    return {"message": "API is running successfully!xxx"}
+    return {"message": "API is running successfully!xxcx"}

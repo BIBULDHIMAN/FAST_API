@@ -16,9 +16,35 @@ jobs:
       - name: Deploy to EC2
         uses: appleboy/ssh-action@v1.2.0
         with:
-          host: ${{ secrets.EC2_HOST }}
-          username: ${{ secrets.EC2_USER }}
-          key: ${{ secrets.EC2_SSH_KEY }}
+          host: 13.210.24.70
+          username: ubuntu
+          key: -----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEA9APclaCV3CXmtRt6Ui44gLB/3wTjKui4bASvkGTx9VYSo9HS
+56IX+mAQg3M69SYI6jMKVuAFv0WmWJ93QeAzfR7rWHPr5Ocbq5CZriXh+YT52eZl
+dWs6xL23ucylb3DOkhq1Ho/tges+Z6KrTbra/TptxMq99xnnm9R/avqsK7awZJAE
+f+PZskcbju/D7+O/ON6VCScpp1LpM8pnY8gVn9p7MlMYbpwBDhQKyf3+xMlT6GFO
+m/chOcjOUpry067TKFf0YSTvGuHSgvjKPvgLRsVzDeILNJALwsPeOn90oirKwngf
+O6a2WfaUL7CwOCsp1DwCcmFXUe1jUR/8MdBWDwIDAQABAoIBADqCGof+AzDQHatb
+NU8zKfUhXOe6okWNm3q6/OWgbqumwb1p+Cn2Ic207wC1xnM1dXnCVz5RZM9iAerK
+AaxX98COg1uoH+24xFe0ykSJbM+JZOcsaTNoTKUT4FO6kAhSghViNf9n/0jhgQsU
+ZAK1RQDm258OBdKT8YbZwtuB03p/UZj7DNvWH6E59mbvl6qVFcu9otP3qW4CezmC
+EOHkT4zy99ysNm1JWxNF35Q75esJ47YiPhkBIDpQ+0X0gaGEYH+yRUoKDQMh8wMV
+XEG6po4aqoWzjuXJGIxHsb26SeJSBrT1ZMyrYVp++M0CXwh+14tUGioTllxNYPkQ
+x4A33WECgYEA/dVdpD2TJ9Zfse6zQ43AMjrRexwDBdgkK+k0Ggm28dZkIw81YytW
+niuXUTtUm3cWZzrsTnEKop0MOX+wGHjDYp6U74i6/WR4DDEbpFAbtVIZg8IP3ipn
+Izk6xIm6Brh1xziug/Mg4N/hGUCtwsPi5eBPspR3kwh+vXrrygEnkokCgYEA9hkK
+2y2TqQoteIi2QI0zWNjZ8Agk3dPgOnDJBs/EjDFsnxuF69iykGRguQBqVqVyTSdZ
+PJZ1WmwanvEXoL/DGjGMdb0F1XoWZNlV4HMZEJNT/A//lgfpZlkdODrKMVURTZT+
+hjvpFFzq117IV/wOI0UXdZgog2rErVsk59p03dcCgYAbSEecU5HxgjUe5s0VwbKa
+s3+4f7ZDdovMvHABLHIhZC23JvdSBWJ19bF55aqeWxppVgf4FmZSPBcIRxUiTDiT
+7P+ND2Epwxa0GMMj0ghoYL6lTsJt2pjjTE9ouHTqLAFcvFblj8hE40tKb409ldhZ
+ZNasFxETGKKmswOM3rrmIQKBgQCd1ofo9T1cUIPDZ+OEWUuSc1qsIX0LrSWGNeoo
+7T7BL73b+joVfuFfzJFgdky9j9VUeKU6P8G6odUdFcIyvmrytM7CgN5qAai1O9Nh
+ZlCwGd3mr5gccKyYkRU1iDdAFrBHUwU/sNMX1VRll4vlKmsi4eBe8p0hVGwaR3fP
+IISN9wKBgQDy6cRHOi3bTEfF4YO5tSMUKX9vkS4H9Lbmx43bBERHJ8SUj2HBNYgp
+ffrm0CqKD76G5LxiJ/GGbhTgCi+QKwXLObReeFt6N1I1YwGmKCcy4wJ58EJeTjOf
+8ntJANi24SY70/4UDTAOMuvd3b7PRGqDvkl8DMU3NRceB0PBHuuKgg==
+-----END RSA PRIVATE KEY-----
           script: |
             cd ~/FAST_API
             git pull origin main
